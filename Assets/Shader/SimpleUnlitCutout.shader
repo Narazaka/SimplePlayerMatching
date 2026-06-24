@@ -4,11 +4,12 @@ Shader "SimpleUnlit/Cutout"
     {
         _MainTex ("Texture", 2D) = "white" {}
         _Color ("Color Tint", Color) = (1,1,1,1)
-        _Cutout ("Cutout Threshold", Range(0, 1)) = 0.5
+        _Cutout ("Cutout Threshold", Range(0, 1)) = 0.01
     }
     SubShader
     {
-        Tags { "RenderType"="Cutout" "Queue"="AlphaTest" "VRCFallback"="Cutout" }
+        Tags { "RenderType"="Transparent" "Queue"="Transparent" "VRCFallback"="Transparent" }
+        Blend SrcAlpha OneMinusSrcAlpha
         LOD 100
 
         Pass
