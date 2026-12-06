@@ -1,6 +1,8 @@
 # Simple Player Matching
 
-desc
+相手をクリックする簡単操作で好意が伝えられるシステム。
+
+![usage](Assets/Description/SimplePlayerMatchingDescription.png)
 
 ## Install
 
@@ -16,7 +18,9 @@ https://github.com/Narazaka/SimplePlayerMatching/releases/latest から `net.nar
 
 ## Usage
 
-TODO
+SimplePlayerMatching prefabをシーンに置く。
+
+`SimplePlayerMatching/PlayerObject/PlayerStalker/AboveHead/LikeMark/Mark` でマーカーの出る位置は変更出来ます。
 
 ## License
 
